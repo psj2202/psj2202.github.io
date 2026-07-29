@@ -7,6 +7,7 @@
     <title>Systems Software Portfolio</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
+    <script src="game.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -33,13 +34,45 @@
       </section>
 
       <section id="experience" class="content-section" aria-labelledby="experience-title">
-        <p class="section-label">02 / WORK</p>
+        <p class="section-label">02 / EXPERIENCE</p>
         <h2 id="experience-title">Experience</h2>
-        <p>Selected professional experience will be presented here using approved, public CV content.</p>
+        <div class="timeline-card">
+          <p class="card-kicker">SAMSUNG ELECTRONICS · SYSTEM SOFTWARE</p>
+          <h3>Senior System Software Engineer</h3>
+          <p>23 years of experience across Linux and Android mobile platforms, with work spanning bootloader, kernel drivers, power management, memory management, and system bring-up.</p>
+        </div>
+      </section>
+
+      <section id="projects" class="content-section" aria-labelledby="projects-title">
+        <p class="section-label">03 / PROJECTS</p>
+        <h2 id="projects-title">Projects</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <p class="card-kicker">PLATFORM ENGINEERING</p>
+            <h3>Android Platform Bring-up</h3>
+            <p>Bootloader-to-kernel bring-up, BSP review, lock-up investigation, and production issue support across mobile platforms.</p>
+          </article>
+          <article class="project-card">
+            <p class="card-kicker">HARDWARE ACCELERATION</p>
+            <h3>NPU System Integration</h3>
+            <p>NPU driver integration, system bring-up, machine-learning model support, and cross-functional hardware collaboration.</p>
+          </article>
+          <article class="project-card">
+            <p class="card-kicker">POWER &amp; PERFORMANCE</p>
+            <h3>Battery Efficiency</h3>
+            <p>System-level power efficiency work including CPU-abusing app detection and memory leak analysis.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="research" class="content-section" aria-labelledby="research-title">
+        <p class="section-label">04 / RESEARCH</p>
+        <h2 id="research-title">Research focus</h2>
+        <p>Practical investigation of kernel behavior, performance, thermal control, memory, and hardware acceleration in constrained embedded systems.</p>
       </section>
 
       <section id="skills" class="content-section" aria-labelledby="skills-title">
-        <p class="section-label">03 / TOOLKIT</p>
+        <p class="section-label">05 / TOOLKIT</p>
         <h2 id="skills-title">Skills</h2>
         <div class="tag-list" aria-label="Core skills">
           <span>Linux / Android Kernel</span>
@@ -51,9 +84,31 @@
       </section>
 
       <section id="games" class="content-section game-placeholder" aria-labelledby="games-title">
-        <p class="section-label">04 / PLAYGROUND</p>
+        <p class="section-label">06 / PLAYGROUND</p>
         <h2 id="games-title">Games</h2>
-        <p>The keyboard Tetris playground will be added in a later loop.</p>
+        <p>Keyboard-only Tetris. Focus the board, then use the arrow keys and Space.</p>
+        <div class="game-shell" data-game="tetris">
+          <div class="game-toolbar" aria-live="polite">
+            <span>Score <strong id="score">0</strong></span>
+            <span>High score <strong id="high-score">0</strong></span>
+            <span id="game-status">Ready</span>
+          </div>
+          <div class="game-layout">
+            <canvas id="tetris-board" width="300" height="600" tabindex="0" aria-label="Tetris game board"></canvas>
+            <div class="game-controls">
+              <p class="control-hint">← → move · ↑ rotate · ↓ soft drop · Space hard drop · P pause · R restart</p>
+              <button id="start-game" type="button">Start game</button>
+              <button id="pause-game" type="button">Pause</button>
+              <button id="restart-game" type="button">Restart</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="content-section" aria-labelledby="contact-title">
+        <p class="section-label">07 / CONTACT</p>
+        <h2 id="contact-title">Contact</h2>
+        <p>Professional contact details are available on request.</p>
       </section>
     </main>
 

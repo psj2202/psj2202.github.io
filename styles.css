@@ -62,13 +62,34 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
 }
 
 .content-section > p:not(.section-label) { color: var(--muted); max-width: 42rem; }
+.timeline-card, .project-card { background: var(--surface); border: 1px solid var(--surface-raised); border-radius: 1rem; padding: clamp(1.25rem, 3vw, 2rem); }
+.timeline-card h3, .project-card h3 { margin: 0.35rem 0 0.65rem; }
+.timeline-card p:last-child, .project-card p:last-child { color: var(--muted); margin-bottom: 0; }
+.card-kicker { color: var(--accent); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.12em; margin: 0; }
+.project-grid { display: grid; gap: 1rem; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 1.5rem; }
 .tag-list { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
 .tag-list span { background: var(--surface); border-radius: 999px; color: var(--muted); padding: 0.6rem 0.9rem; }
 .game-placeholder { background: linear-gradient(135deg, var(--surface), var(--bg)); padding-inline: clamp(1rem, 4vw, 3rem); }
+.game-shell { margin-top: 1.5rem; max-width: 42rem; }
+.game-toolbar { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; margin-bottom: 1rem; }
+.game-toolbar span { color: var(--muted); font-size: 0.85rem; }
+.game-toolbar strong { color: var(--text); }
+.game-layout { align-items: flex-start; display: flex; flex-wrap: wrap; gap: 1.5rem; }
+#tetris-board { background: #090909; border: 2px solid var(--surface-raised); border-radius: 0.5rem; display: block; height: min(600px, 78vw); image-rendering: pixelated; max-width: 100%; width: 300px; }
+#tetris-board:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.game-controls { display: grid; gap: 0.75rem; max-width: 15rem; }
+.control-hint { color: var(--muted); font-size: 0.85rem; margin: 0 0 0.5rem; }
+button { background: var(--accent); border: 0; border-radius: 999px; color: #081c0e; cursor: pointer; font: inherit; font-weight: 800; padding: 0.7rem 1rem; }
+button:hover { filter: brightness(1.08); }
+button:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
 .site-footer { color: var(--muted); margin: 0 auto; max-width: var(--max-width); padding: 2rem clamp(1rem, 4vw, 4rem) 4rem; }
 
-@media (max-width:  fortyrem) {
+@media (max-width: 40rem) {
   .site-header { align-items: flex-start; flex-direction: column; gap: 0.75rem; }
   nav { gap: 0.75rem; }
   .hero { min-height: 52vh; }
+}
+
+@media (max-width: 52rem) {
+  .project-grid { grid-template-columns: 1fr; }
 }
