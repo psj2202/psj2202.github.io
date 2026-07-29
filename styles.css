@@ -23,6 +23,8 @@ body {
 
 a { color: inherit; }
 
+#fireworks { height: 100%; inset: 0; pointer-events: none; position: fixed; width: 100%; z-index: 1; }
+
 a:focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 4px;
@@ -47,7 +49,7 @@ nav { display: flex; flex-wrap: wrap; gap: 1rem; }
 nav a { color: var(--muted); font-size: 0.9rem; text-decoration: none; }
 nav a:hover { color: var(--text); }
 
-main { margin: 0 auto; max-width: var(--max-width); padding: 0 clamp(1rem, 4vw, 4rem); }
+main { margin: 0 auto; max-width: var(--max-width); padding: 0 clamp(1rem, 4vw, 4rem); position: relative; z-index: 1; }
 
 .hero { min-height: 58vh; padding: clamp(5rem, 13vw, 10rem) 0 5rem; }
 .eyebrow, .section-label { color: var(--accent); font-size: 0.75rem; font-weight: 800; letter-spacing: 0.14em; }
